@@ -1,0 +1,32 @@
+{
+    "best_model": "random_forest",
+    "accuracy": 0.7582,
+    "macro_f1": 0.709,
+    "all_model_scores": {
+        "logistic_regression": 0.6933,
+        "random_forest": 0.709,
+        "xgboost": 0.7021
+    },
+    "confusion_matrix": [
+        [
+            202,
+            49,
+            33
+        ],
+        [
+            26,
+            88,
+            45
+        ],
+        [
+            11,
+            50,
+            381
+        ]
+    ],
+    "class_labels": [
+        "Dropout",
+        "Enrolled",
+        "Graduate"
+    ]
+}
