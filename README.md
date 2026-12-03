@@ -1,4 +1,4 @@
-# 🎓 Student Performance & Dropout Risk Predictor
+#  Student Performance & Dropout Risk Predictor
 
 An explainable machine learning system that predicts a student's academic risk category (**Dropout / Enrolled / Graduate**) and explains *why*, using SHAP-based interpretability. Built as a third-year ML class project.
 
